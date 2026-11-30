@@ -1,25 +1,25 @@
 class Acrun < Formula
   desc "Fetch AtCoder samples, test your solution locally, and get ready to submit"
   homepage "https://hina-kura49.github.io/acrun/"
-  version "1.0.1"
+  version "1.1.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hina-kura49/acrun/releases/download/v1.0.1/acrun-aarch64-apple-darwin.tar.xz"
-      sha256 "916e007b33846684af55a6657addbc47b29e48e2f56249a3168ae4f20ed29cb0"
+      url "https://github.com/hina-kura49/acrun/releases/download/v1.1.0/acrun-aarch64-apple-darwin.tar.xz"
+      sha256 "b75e9de54bc7c5f9e5fdb5ba8e871e9627ca0d15e9989c6bb198a66754f0c81a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hina-kura49/acrun/releases/download/v1.0.1/acrun-x86_64-apple-darwin.tar.xz"
-      sha256 "3ea8f9692f1fa2c083c39646ed9413cdff693cf84c9e3b5fb00549619887b462"
+      url "https://github.com/hina-kura49/acrun/releases/download/v1.1.0/acrun-x86_64-apple-darwin.tar.xz"
+      sha256 "0d0ae45f250202552f131fa1fa0a05ec711e2c50126435872170012eb65c712f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hina-kura49/acrun/releases/download/v1.0.1/acrun-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "88b8bdb2e3fb42b119f6e2d5e76fb6816e92cb64b0b15607c3014f511579b23f"
+      url "https://github.com/hina-kura49/acrun/releases/download/v1.1.0/acrun-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4a670b18a5b8b516e3d3acbcaf7b887cb0bd669fb8cc3d7abea29d834bbc9e63"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hina-kura49/acrun/releases/download/v1.0.1/acrun-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "3e05644589b37a9e3e3edaa78ed3e77f929e5f10713084ae5ed2adcafd8fe748"
+      url "https://github.com/hina-kura49/acrun/releases/download/v1.1.0/acrun-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4f5129f1afcc2aec802e79ada4c73d844cdb68ddd84780e29384d6c4d189b31b"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
