@@ -4,7 +4,7 @@
 # Casks/agent-door.rb); see README.md in this folder for the release steps.
 cask "agent-door" do
   version "0.5.0"
-  sha256 "REPLACE_WITH_THE_SHA256_FROM_THE_RELEASE"
+  sha256 "0716ef4d058c3c6c9ceb144b77bd6eff0566bb5f05a93a518cad1ecb57a0666b"
 
   url "https://github.com/hina-kura49/agent-door/releases/download/v#{version}/AgentDoor-#{version}-macOS.zip"
   name "AgentDoor"
