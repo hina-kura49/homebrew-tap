@@ -3,8 +3,8 @@
 # the PATH. Lives in the tap repository (github.com/hina-kura49/homebrew-tap,
 # Casks/agent-door.rb); see README.md in this folder for the release steps.
 cask "agent-door" do
-  version "0.5.1"
-  sha256 "21c58e791de234c2b316b6415847fb20571d746bf222c16563a1ddc73e33225c"
+  version "0.5.2"
+  sha256 "d06c99691c8ed21015c632a21defffc531747fbaeaa1d28a9c5eea733b542f84"
 
   url "https://github.com/hina-kura49/agent-door/releases/download/v#{version}/AgentDoor-#{version}-macOS.zip"
   name "AgentDoor"
