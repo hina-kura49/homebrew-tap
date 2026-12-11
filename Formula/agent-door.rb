@@ -4,8 +4,8 @@
 class AgentDoor < Formula
   desc "Local firewall for AI coding agents: catches leaked secrets and prompt injection"
   homepage "https://github.com/hina-kura49/agent-door"
-  url "https://github.com/hina-kura49/agent-door/archive/refs/tags/v0.5.3.tar.gz"
-  sha256 "daaaf8e2ec4b160b06b845b8914c30340ee1297ab0fbff5f0471ea81256c711b"
+  url "https://github.com/hina-kura49/agent-door/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "d3bd91e3f4b831a24a2a9a58d2bcacbc12ef8ca7754f24c426a6c742eb941bd9"
   license "MIT"
   head "https://github.com/hina-kura49/agent-door.git", branch: "master"
 
